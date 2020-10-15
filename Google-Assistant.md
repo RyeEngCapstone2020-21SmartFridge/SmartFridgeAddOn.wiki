@@ -1,1 +1,1 @@
-![](https://codelabs.developers.google.com/codelabs/actions-1/)
+![Picture](https://codelabs.developers.google.com/codelabs/actions-1/)
