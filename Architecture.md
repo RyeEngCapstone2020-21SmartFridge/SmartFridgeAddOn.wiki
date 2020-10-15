@@ -1,5 +1,5 @@
 # Major Architecture
-The 4 Components
+The 4 major components of the smart fridge architecture are:
 1. Cloud Backend
 2. Image Recognition service
 3. Image Capture System
