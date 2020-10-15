@@ -4,6 +4,7 @@ The 4 major components of the smart fridge architecture are:
 2. Image Recognition service
 3. Image Capture System
 4. Ui (App, voice control)
+![](https://github.com/RyeEngCapstone2020-21SmartFridge/SmartFridgeAddOn/blob/master/MajorArchitecture.png)
 
 ## Cloud Backend
 ### Functional Requirements
