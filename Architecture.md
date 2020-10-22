@@ -8,6 +8,14 @@ The 4 major components of the smart fridge architecture are:
 
 ## Cloud Backend
 ### Functional Requirements
+Needs to:
+* take data from device
+* store for app retrieval
+* send for tagging
+* have endpoints for data retrieval
+  * for app and voice
+  * some sort of ability to separate multiple users data (depends on flc decision on necessity)
+* possibly needs middle-ware between internal and external services to support functionality  
 
 ## Image Recognition service
 ### Functional Requirements
@@ -22,3 +30,30 @@ Every time the fridge is closed or every 12h
 2. Send to Cloud Backend
 ## UI
 ### Functional Requirements
+Has 2 sub components:
+1. App
+2. Voice control
+
+For App:
+
+* Access what is in my fridge (list)
+  * Have sort options
+* Is X in my fridge (search)
+  * Sub group list
+* Get latest image from the fridge
+* Hardware configuration options
+  * mock ip assignment
+  * assign to home
+
+For Voice:
+
+* Access what is in my fridge (list)
+* Is X in my fridge (search)
+  * Sub group list
+
+Not mvp:
+* Recipe configurator for app subset in voice
+  * create recipe
+  * check if this recipe can be made or ingredients needed
+  * Suggest a recipe based on ingredients (List from fewest then alpha) 
+  * Favorites at top all the time
