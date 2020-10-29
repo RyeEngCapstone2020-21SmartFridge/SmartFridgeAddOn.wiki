@@ -14,14 +14,17 @@ Needs to:
 * send for tagging
 * have endpoints for data retrieval
   * for app and voice
-  * some sort of ability to separate multiple users data (depends on flc decision on necessity)
-* possibly needs middle-ware between internal and external services to support functionality  
+* possibly needs middle-ware between internal and external services to support functionality 
+### Service provider
+AWS due to team experience and rich feature set to cost ratio.
 
 ## Image Recognition service
 ### Functional Requirements
 Recognize contents of image provided
 * Single image IN 
 * List of contents OUT
+### Service provider
+Amazon rekognition due to integration with AWS backend.
 
 ## Image Capture System
 ### Functional Requirements
