@@ -38,7 +38,7 @@ Every time the fridge is closed or every 12h
 ### Service provider
 Laptop client that sends image data to cloud backend
 * should have live and pre-recorded images
-* language should be oop decided by implementer
+* language should be oop decided by implementer (c# recommended for windows interoperability)
 * use windows image capture api
 ## UI
 ### Functional Requirements
