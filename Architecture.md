@@ -17,6 +17,10 @@ Needs to:
 * possibly needs middle-ware between internal and external services to support functionality 
 ### Service provider
 AWS due to team experience and rich feature set to cost ratio.
+* Lambdas for actions
+* EC2 with dynamo Db
+* Micro-services implementation
+* Language decided on a service by service basis
 
 ## Image Recognition service
 ### Functional Requirements
@@ -31,11 +35,17 @@ Amazon rekognition due to integration with AWS backend.
 Every time the fridge is closed or every 12h
 1. Take image of fridge contents 
 2. Send to Cloud Backend
+### Service provider
+Laptop client that sends image data to cloud backend
+* should have live and pre-recorded images
+* language should be oop decided by implementer
+* use windows image capture api
 ## UI
 ### Functional Requirements
 Has 2 sub components:
 1. App
 2. Voice control
+
 
 For App:
 
@@ -60,3 +70,13 @@ Not mvp:
   * check if this recipe can be made or ingredients needed
   * Suggest a recipe based on ingredients (List from fewest then alpha) 
   * Favorites at top all the time
+
+### Service provider
+For App:
+* Implement as a [progressive web app](https://web.dev/progressive-web-apps/)
+  *js with angular, html, css
+
+For Voice:
+Use Google assistant
+* DialogFlow 
+* [Resources](https://developers.google.com/assistant)
