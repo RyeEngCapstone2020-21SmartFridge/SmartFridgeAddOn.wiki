@@ -6,6 +6,23 @@ The 4 major components of the smart fridge architecture are:
 4. Ui (App, voice control)
 ![](https://github.com/RyeEngCapstone2020-21SmartFridge/SmartFridgeAddOn/blob/master/MajorArchitecture.png)
 
+## Data flow
+### Image input
+1. Capture Image on fridge close based on light sensor(simulated with button press in simulator)
+2. Send image to cloud backend image input endpoint (image with timestamp)
+3. If image is the latest (if not latest discard image)
+4. Save image to db
+5. Send image to processing service
+6. Perform post processing on returned data to filter relevant results
+7. Save post processed data to db
+### Content request
+1. Request for contents triggered by app or voice (voice is translated through Dialogflow)
+2. Request comes into content request endpoint
+3. Endpoint attempts to retrieve contents from db
+4. If contents exist return contents
+5. Otherwise wait short time and check again
+6. If still no contents return error (check back later)
+7. If it is there return contents
 ## Cloud Backend
 ### Functional Requirements
 Needs to:
