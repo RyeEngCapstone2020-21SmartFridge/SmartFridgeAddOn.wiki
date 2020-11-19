@@ -47,6 +47,15 @@ Recognize contents of image provided
 ### Service provider
 Amazon rekognition due to integration with AWS backend.
 
+Saas chosen for ease as well as the pre-trained data sets that would be prohibitively expensive to model given our resources.  Getting a large enough data set to train a deep learning model would be expensive in both time and money.  Saas solutions offer pre-configured and modifiable models that are cloud based and easily used for our small operation.
+
+Rekognition was chosen due to its cost as well as its integrations with AWS (our preferred cloud provider)
+
+As a fall back plan:
+1. Other Saas solutions by microsoft and google can be used if Rekognition is not providing adequate results.
+2. [OpenCV](https://github.com/opencv/opencv) can be put as a service in the cloud backend(or seperate container) if no Saas solutions are providing results
+
+
 ## Image Capture System
 ### Functional Requirements
 Every time the fridge is closed or every 12h
