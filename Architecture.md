@@ -23,6 +23,7 @@ The 4 major components of the smart fridge architecture are:
 5. Otherwise wait short time and check again
 6. If still no contents return error (check back later)
 7. If it is there return contents
+8. Present data based on app or voice 
 ## Cloud Backend
 ### Functional Requirements
 Needs to:
