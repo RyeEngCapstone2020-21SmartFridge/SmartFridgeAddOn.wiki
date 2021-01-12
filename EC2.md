@@ -1,0 +1,16 @@
+User: `ec2-user`
+
+Address: `ec2.inmyfridge.info`
+
+Connect command: `ssh -i "smart-fridge-ec2-key.pem" ec2-user@ec2.inmyfridge.info`
+
+Connect using your preferred method, the above command, or simply use the **ec2-connect.sh** script in the repo. This script accepts an optional argument for the path to the key, but defaults to "../smart-fridge-ec2-key.pem", so I recommend storing the key in the same directory as your repo root folder.
+
+***
+
+The instance has an associated [Elastic IP Address](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html), to keep a consistent address. I created a record in our [hosted zone (our domain)](https://console.aws.amazon.com/route53/v2/hostedzones#ListRecordSets/Z01714912OA1XQZ2ULH4) that redirects ec2.inmyfridge.info to the respective elastic IP address.
+
+**Note:** If we turn off our EC2 instance I think we might need to release the elastic IP address to avoid a bill.
+
+[EC2 Management Console](https://ca-central-1.console.aws.amazon.com/ec2/v2/home?region=ca-central-1#Instances:)
+
