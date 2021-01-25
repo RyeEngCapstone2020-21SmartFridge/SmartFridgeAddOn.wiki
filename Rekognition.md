@@ -1,0 +1,2 @@
+[Camera Set-up Recommendations](https://docs.aws.amazon.com/rekognition/latest/dg/recommendations-camera-image-video.html)
+[Detecting Labels in an image](https://docs.aws.amazon.com/rekognition/latest/dg/labels-detect-labels-image.html)
